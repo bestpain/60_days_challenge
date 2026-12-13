@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: spring-observability-lab
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: metrics,threaddump
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+  mvc:
+    servlet:
+      path: /api
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE

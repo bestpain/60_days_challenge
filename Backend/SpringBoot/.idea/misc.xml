@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Inventory Reservation/pom.xml" />
+        <option value="$PROJECT_DIR$/Inventory-Reservation/pom.xml" />
+        <option value="$PROJECT_DIR$/Validation-Error-Handling/pom.xml" />
+        <option value="$PROJECT_DIR$/N-Plus-1/pom.xml" />
+        <option value="$PROJECT_DIR$/Spring-secuirty-JWT/pom.xml" />
+        <option value="$PROJECT_DIR$/Idempotency-Handling/pom.xml" />
+        <option value="$PROJECT_DIR$/Redis-Caching/pom.xml" />
+        <option value="$PROJECT_DIR$/Filtering-Sorting/pom.xml" />
+        <option value="$PROJECT_DIR$/Asynchronous-Processing/pom.xml" />
+        <option value="$PROJECT_DIR$/Debugging-Memory-Leaks/pom.xml" />
+        <option value="$PROJECT_DIR$/Api-Design-Q1/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-observability-lab/pom.xml" />
+        <option value="$PROJECT_DIR$/Rest-Client/pom.xml" />
+        <option value="$PROJECT_DIR$/Web-Client/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/Inventory Reservation/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="24" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Api-Design-Q1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Api-Design-Q1/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Asynchronous-Processing/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Asynchronous-Processing/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Debugging-Memory-Leaks/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Debugging-Memory-Leaks/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Filtering-Sorting/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Filtering-Sorting/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Idempotency-Handling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Idempotency-Handling/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Inventory Reservation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Inventory Reservation/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Inventory-Reservation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Inventory-Reservation/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/N-Plus-1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/N-Plus-1/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Redis-Caching/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Redis-Caching/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Rest-Client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Rest-Client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Spring-secuirty-JWT/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Spring-secuirty-JWT/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Validation-Error-Handling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Validation-Error-Handling/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Web-Client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Web-Client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-observability-lab/order-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-observability-lab/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spring-observability-lab/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

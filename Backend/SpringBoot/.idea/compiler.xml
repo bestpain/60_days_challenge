@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Asynchronous-Processing" />
+        <module name="Filtering-Sorting" />
+        <module name="Validation-Error-Handling" />
+        <module name="Redis-Caching" />
+        <module name="Api-Design-Q1" />
+        <module name="Spring-security-JWT" />
+        <module name="Debugging-Memory-Leaks" />
+        <module name="Rest-Client" />
+        <module name="Inventory-Reservation" />
+        <module name="Idempotency-Handling" />
+        <module name="order-service" />
+        <module name="Web-Client" />
+        <module name="N-Plus-1" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Inventory_Reservation" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Api-Design-Q1" options="-parameters" />
+      <module name="Asynchronous-Processing" options="-parameters" />
+      <module name="Debugging-Memory-Leaks" options="-parameters" />
+      <module name="Filtering-Sorting" options="-parameters" />
+      <module name="Idempotency-Handling" options="-parameters" />
+      <module name="Inventory-Reservation" options="-parameters" />
+      <module name="N-Plus-1" options="-parameters" />
+      <module name="Redis-Caching" options="-parameters" />
+      <module name="Rest-Client" options="-parameters" />
+      <module name="Spring-security-JWT" options="-parameters" />
+      <module name="Validation-Error-Handling" options="-parameters" />
+      <module name="Web-Client" options="-parameters" />
+      <module name="order-service" options="-parameters" />
+      <module name="spring-observability-lab" options="" />
+    </option>
+  </component>
+</project>

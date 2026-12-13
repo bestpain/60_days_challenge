@@ -1,0 +1,14 @@
+.user {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px;
+}
+
+.search {
+  padding: 20px;
+
+  input {
+    width: 50%;
+    height: 30px;
+  }
+}

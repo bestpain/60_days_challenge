@@ -1,0 +1,82 @@
+1. how to fix dependecy vunerbality issue - check for transative dependecy  - mvn dependency:tree - update the parent spring boot version to correct one
+1. (using uuid + long id) for creating a id for products/users
+1. use flyway for db migration and modication, if maitains a history/table of changes
+1. use autoincremetn as sequence strategy instead of identity since it does not checks for new id before insert and benificaial in case of batch insert of save.all
+1. use ddl-auto as validate in prod
+1. CommandLineRunner is a Spring bean specifically designed to run code after the application starts
+1. in non atomic update lost update problem occurs and final value will be the last thread which writes
+1. Java's synchronized method acquires the monitor lock of the object on which the method is invoked.
+
+1.Yes, you need @Transactional when using @Modifying in Spring Data JPA for any custom update, delete, or insert query. Without a transaction, Spring throws an exception because modifying the database requires an active transaction context
+
+1.Without concurrency protection, concurrent read-modify-write operations can overwrite each other's changes, causing lost updates.
+; it's the last successful write that reaches the database for that row, which can overwrite earlier changes.
+
+1. implemting optimistic lock using version - drawback if muntiple thread trying to reserve then only one will able to update since version is same for every thread on intial read.
+"if multiple threads try to reserve then only one is successful"
+is correct when they are all operating on the same product version at the same time.
+
+
+1. using dto projection with joins to view realationship columns without recursion
+2. use join fetch to get entity along with groupings relation
+
+
+
+spring security setup
+1. add spring secuirty dependecy
+2. SecurityConfig.java -> create a bean of SecurityFilterChain and config HttpSecurity to permit reqquests based on requriement. 
+	disable csrf on httpsecurity
+	
+3. SecurityConfig.java -> create bean of password encoder which will be used in userservice when saving a new user
+
+4. User.java -> make entity implement userdetails and override methods
+
+5. CustomUserDetailsService.java -> create a userdetailsservice class and implement loadUserByUsername which returns userdetails
+
+6. mark login endpoint as public using httpsecurity -> requestmatchers("/login") -> permitall
+
+7. now configure login controller 
+AuthenticationManagerConfig.java  -> create bean of authneticationProvider -> inside it create a doaauthenicationProvider and pass userdetailservice and passwordencoder.
+DaoAuthenticationProvider knows how to authenticate a username/password using a UserDetailsService and PasswordEncoder.
+
+AuthenticationManagerConfig.java -> Create the bean of AuthenticationManager and pass the authentication provider bean
+ Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+
+8. in your Authservice.java call authenticationManager.authenticate(usernamePasswordAuthenticationToken);
+	it will return us an Authenticaion object which contain principle, authorites, credentials
+
+9. pass this to jwtservice which will generate the token with the authentication principle and return us a string token with payload, expiration
+
+
+
+
+
+10. now setup the authenicated endpoitn where client will provide the token for authenicated resource or endpoint 
+Client
+  │
+  │ Authorization: Bearer <JWT>
+  ↓
+JWT Filter
+  │
+  ├── extract token
+  ├── validate signature
+  ├── validate expiration
+  ├── extract subject (email)
+  │
+  
+ 1. JwtAuthenticationFilter.java -> create a onceperrequestfilter
+ 2. add it in springsecurity filter config -> http.addFilterBefore(
+    jwtAuthenticationFilter,
+    UsernamePasswordAuthenticationFilter.class
+	); 
+	our jwt filter execute before UsernamePasswordAuthenticationFilter(like an anchor)
+
+ 2. extract token in this filter
+ 3. JWTservice.java -> run validate token and verify token signature and extracs payload or subject
+	token -> JJWT parser -> uses SecretKey -> recreates/verifies signature -> signature valid? -> YES -> payload trusted ->  extract "subject" or claim 
+	claim is basically  -> {sub=demo4@gmail.com, iat=1787755414, exp=1787761414}
+	
+ 4. JwtAuthenticationFilter.java -> fetch userdetails from claim email -> create a  UsernamePasswordAuthenticationToken and set it isnide the secuuritycontext
+	
+5. access the authenticion object in the private controller, it will have the user principle.
+ 

@@ -1,0 +1,6 @@
+.product {
+  label {
+    display: inline-flex;
+    gap: 10px;
+  }
+}

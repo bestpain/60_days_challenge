@@ -1,0 +1,4 @@
+DebuggingMemoryLeak\model\User.class
+DebuggingMemoryLeak\DebuggingMemoryLeak.class
+DebuggingMemoryLeak\service\UserService.class
+DebuggingMemoryLeak\controller\UserController.class
